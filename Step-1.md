@@ -1,0 +1,22 @@
+# Step 1 (10%): User profile and user experience goal
+
+## Meeting on January 21, 2020
+We are creating a mobile app to assist older adults with finding new friends. These older adults are over 65 years old, live in Canada, and speak English. These older adults are using this app to find friends and meet these friends in person.
+
+We must be mindful of our population of users because their vision may not be great, they might not be computer fluent, they could be slightly wary of technology, etc. (research needed)
+
+We want the app to produce a list of people who match in interests (weighted aspects so all potential friends are shown in a specific order?), but we also want an events section so that the user can find an event near them (partnerships with retirement communities).
+
+When finding friends, we want to keep in mind
+* location
+* interests, such as fishing, Bingo, etc.
+* if they have access to transportation
+* if they care about religion (if they share the same religion)
+* if they care about political outlook (if they share...)
+* how we will protect this vulnerable population (report button, "be mindful" warnings, maybe NLP)
+
+**When the user first opens the app**, the app will welcome them, explain the purpose of the app, and give them warnings to be mindful when using it.
+
+**When creating a profile**, users will be asked questions (one question at a time per screen) and these questions will help the app determine the user's preferences in order to match with other users.
+
+**When the app matches users**, it will produce an option to chat with the potential friend. In this chat window, the app will say something like "You matched based on your interest in fishing!" and then it will give suggestions for conversation starters (e.g., when was the last time you went fishing?) that they can click on to send to the other person. In this chat window, another "be mindful" warning will be presented.
