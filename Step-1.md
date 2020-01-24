@@ -1,9 +1,12 @@
 # Step 1 (10%): User profile and user experience goal
 
 ## Meeting on January 21, 2020
-We are creating a mobile app to assist older adults with finding new friends. These older adults are over 65 years old, live in Canada, and speak English. These older adults are using this app to find friends and meet these friends in person.
 
-We must be mindful of our population of users because their vision may not be great, they might not be computer fluent, they could be slightly wary of technology, etc. (research needed)
+**Project Topic**: We are creating a mobile app to assist older adults with finding new friends.
+
+**User Profile**: These older adults are over 65 years old, live in Canada, and speak English. We must be mindful of our population of users because their vision may not be great, they might not be computer fluent, they could be slightly wary of technology, etc. (research needed)
+
+**User Experience Goal**: They are using this app to find friends and meet these friends in person either at an event or on their own.
 
 We want the app to produce a list of people who match in interests (weighted aspects so all potential friends are shown in a specific order?), but we also want an events section so that the user can find an event near them (partnerships with retirement communities).
 
