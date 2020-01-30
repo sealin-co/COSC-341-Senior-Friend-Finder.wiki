@@ -6,12 +6,12 @@ Select a project topic and get it approved by the professor by **January 17, 202
 ## [Step 1 (10%)](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Step-1)
 User profile and user needs. Due the **week of February 11?**
 
-## Step 2 (15%)
+## [Step 2 (15%)](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Step-2)
 Identifying users' needs. Due the **week of March 3?**
 
-## Step 3 (20%)
+## [Step 3 (20%)](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Step-3)
 Low-fidelity prototype and evaluation. Due the **week of March 10?**
 
-## Step 4 (35%)
+## [Step 4 (35%)](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Step-4)
 High-fidelity prototype and evaluation. Due the **week of March 17?**
 
