@@ -1,5 +1,7 @@
 # Step 1 (10%): User profile and user experience goal
 
+[Our working document](https://1drv.ms/w/s!AlO7D5ntW4Nmh6Q4JkOyPw5bDZUTTQ?e=KpJZnr) that will eventually be submitted
+
 ## Meeting on January 21, 2020
 
 **Project Topic**: We are creating a mobile app to assist older adults with finding new friends.
