@@ -38,18 +38,7 @@ Briefly explain three primary [usability goals](https://github.com/sealin-co/COS
 Translate these goals mentioned above into criteria (two for each goal, specific and measurable).
 
 ### User Experience Goal
-Explain two key user experience goals for the system.
-
-Experience goals to choose from:
-* Satisfying (productive)
-* Motivating (did not feel like giving up)
-* Enjoyable (no frustrations were encountered)
-* Aesthetically pleasing (subjective)
-* Fun (excited about using it again)
-* Supportive of creativity (e.g., drawing tools)
-* Entertaining (e.g., games)
-* Rewarding (sense of productivity)
-* Helpful (clueless but still made it through)
+Explain two key [user experience goals](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/User-Experience-Goals) for the system.
 
 ### User Profile
 Provide three user profiles for your selected project (include at least one primary and one secondary user profile). Describe how they relate to the system.
