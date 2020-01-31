@@ -31,7 +31,7 @@ On Canvas, the professor uploaded a document describing the requirements for Ste
 
 ### Usability Criteria
 **Step 1**
-Briefly explain three primary [usability goals](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Usability-Goals) of your system.
+Briefly explain three primary [usability goals](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Usability-Goals#list-of-usability-goals) of your system.
 **We decided on effectiveness, utility, and learnability.**
 
 **Step 2**
@@ -41,7 +41,7 @@ Translate these goals mentioned above into criteria (two for each goal, specific
 Explain two key [user experience goals](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/User-Experience-Goals) for the system.
 
 ### User Profile
-Provide three user profiles for your selected project (include at least one primary and one secondary user profile). Describe how they relate to the system.
+Provide three [user profiles](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Users#user-profile) for your selected project (include at least one primary and one secondary user profile). Describe how they relate to the system.
 
 ### Persona
-Create one persona from each user profile (two personas in total)
+Create one [persona](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Users#Persona) from each user profile (two personas in total)
