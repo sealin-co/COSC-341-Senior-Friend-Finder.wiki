@@ -31,16 +31,8 @@ On Canvas, the professor uploaded a document describing the requirements for Ste
 
 ### Usability Criteria
 **Step 1**
-Briefly explain three primary usability goals of your system.
+Briefly explain three primary [usability goals](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Usability-Goals) of your system.
 **We decided on effectiveness, utility, and learnability.**
-
-Usability goals to choose from:
-* Effectiveness: whether users can complete their goals with the system
-* Efficiency: how much time and the number of steps to complete a task
-* Safety: number of errors/time to recover from error
-* Utility: Does it provide sufficient functionality for users to carry out tasks as naturally as possible?
-* Learnability: Can primary and secondary tasks be learned quickly and easily?
-* Memorability: Will users remember all the steps used for carrying out a task?
 
 **Step 2**
 Translate these goals mentioned above into criteria (two for each goal, specific and measurable).
