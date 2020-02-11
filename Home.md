@@ -4,7 +4,7 @@
 Select a project topic and get it approved by the professor by **January 17, 2020**. -- Done!
 
 ## [Step 1 (10%)](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Step-1)
-User profile and user needs. Due the **February 14, 2020**
+User profile and user needs. Due **February 14, 2020**.
 
 ## [Step 2 (15%)](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Step-2)
 Identifying users' needs. Due the **week of February 25?**
