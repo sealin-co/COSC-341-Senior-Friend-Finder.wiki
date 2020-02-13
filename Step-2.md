@@ -12,14 +12,17 @@ Categorize the collected feedback into functional, data, environment and usabili
 **Users:**
 [Information about primary user 1-N with justification]
 [Information about secondary user X with justification]
-Requirement gathering technique and rationale:
+
+**Requirement gathering technique and rationale:**
 [Requirement gathering technique(s) name]
 [Rationale for selecting the technique(s)]
+
 **Users’ feedback (in bullet points):**
 [Summary of Functional requirements]
 [Summary of Data / Resource requirements]
 [Summary of Environment requirements]
 [Summary of Usability requirements]
+
 **Two scenarios:**
 [Scenario 1]
 [Scenario 2]
