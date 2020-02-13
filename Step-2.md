@@ -1,6 +1,6 @@
 # Step 2 (15%): Identifying users' needs
 
-[Working document for Step 2](https://1drv.ms/w/s!AlO7D5ntW4Nmh6kpSfgHO3B-qWXVbA?e=83vRB8)
+[Working document for Step 2 Part 1](https://1drv.ms/w/s!AlO7D5ntW4Nmh6kpSfgHO3B-qWXVbA?e=83vRB8)
 
 **due February 28 by 9pm**
 
