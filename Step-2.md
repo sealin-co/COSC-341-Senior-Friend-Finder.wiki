@@ -10,23 +10,23 @@ Categorize the collected feedback into functional, data, environment and usabili
 ## Possible answer template
 ### First PDF File
 **Users:**
-[Information about primary user 1-N with justification]
-[Information about secondary user X with justification]
+* [Information about primary user 1-N with justification]
+* [Information about secondary user X with justification]
 
 **Requirement gathering technique and rationale:**
-[Requirement gathering technique(s) name]
-[Rationale for selecting the technique(s)]
+* [Requirement gathering technique(s) name]
+* [Rationale for selecting the technique(s)]
 
 **Users’ feedback (in bullet points):**
-[Summary of Functional requirements]
-[Summary of Data / Resource requirements]
-[Summary of Environment requirements]
-[Summary of Usability requirements]
+* [Summary of Functional requirements]
+* [Summary of Data / Resource requirements]
+* [Summary of Environment requirements]
+* [Summary of Usability requirements]
 
 **Two scenarios:**
-[Scenario 1]
-[Scenario 2]
+* [Scenario 1]
+* [Scenario 2]
 
 ### Second PDF File
 **Requirement gathering materials:**
-[In a separate file, please include all the materials that you used to collect users’ feedback – e.g., including individual users response]
+* [In a separate file, please include all the materials that you used to collect users’ feedback – e.g., including individual users response]
