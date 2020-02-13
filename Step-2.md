@@ -8,7 +8,7 @@ The goal of this step is to gather requirements for your project, where you need
 Categorize the collected feedback into functional, data, environment and usability requirements. There should be at least three major findings under each category. Also, produce two scenarios showing how the users are expected to interact with the system.
 
 ## Possible answer template
-###First PDF File
+### First PDF File
 **Users:**
 [Information about primary user 1-N with justification]
 [Information about secondary user X with justification]
