@@ -1,7 +1,7 @@
 A questionnaire consists of a series of questions for the purpose of gathering information from respondents as a [requirements gathering technique](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Requirements).
 
 * They can be thought of as a kind of written interview and can be carried out by telephone, computer, or post.
-* Can contain a mix of open and closed questions (see [Interviews](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Interviews))
+* Can contain a mix of open and closed questions (see [Interviews](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Interviews#Types-of-Questions))
 * Can collect both qualitative and quantitative data
 * The design of the questionnaire is crucial; should be tested on a few people before having the target population complete it
 
