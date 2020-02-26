@@ -1,11 +1,11 @@
 # Types of Requirements
 **Requirements** are statements about an intended product that specifies what it should do or how it should perform.
 There are 5 primary types of requirements:
-1. Functional
-2. Data
-3. Environmental/Context of Use
-4. User
-5. Usability
+1. **Functional**: what the system should do
+2. **Data**: what types of data need to be stored, how will they be stored, what is the size and accuracy of the data?
+3. **Environmental/Context of Use**: the circumstances in which the interactive product will be expected to operate (physical, social, technical, etc.)
+4. **[User](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Users)**: user requirements capture the characteristics of the intended user group, along with user characteristics, experience, and [user experience goals](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/User-Experience-Goals)
+5. **Usability**: what is required to make the system usable? Should capture the [usability goals](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Usability-Goals) and associated measures for a particular product
 
 # Methods for Gathering Requirements
 The purpose of requirement gathering is to collect sufficient, relevant, and appropriate data so that a set of stable requirements can be produced.
