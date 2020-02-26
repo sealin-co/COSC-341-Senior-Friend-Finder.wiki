@@ -1,4 +1,4 @@
-An interviews is a "conversation with a purpose" that is primarily used for collecting **qualitative** data.
+An interview is a "conversation with a purpose" that is primarily used for collecting **qualitative** data as a [data gathering technique](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Requirements).
 Interviews can have one of three structures that differ in how much control the interviewer places on the conversation: open-ended, structured, or semi-structured.
 Read below for interview techniques, types of questions, data collection, and format.
 
