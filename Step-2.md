@@ -9,7 +9,7 @@ Categorize the collected feedback into functional, data, environment and usabili
 
 ## Possible answer template
 ### First PDF File
-**Users:**
+**[Users](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Users):**
 * [Information about primary user 1-N with justification]
 * [Information about secondary user X with justification]
 
