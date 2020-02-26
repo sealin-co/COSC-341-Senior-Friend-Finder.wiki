@@ -1,4 +1,5 @@
 AKA group interview
+
 A [requirements gathering technique](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Requirements) where a group is gathered that is representative of the target population and the interviewer acts as a facilitator.
 
 Strenghts:
