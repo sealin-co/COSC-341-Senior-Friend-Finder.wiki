@@ -1,10 +1,10 @@
 A [requirements gathering technique](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Requirements) that can be a quick and effective way of collecting data with minimal intrusion because you observe users as they conduct a task.
 
-## Types of Observations
+Types of Observations:
 * can observe users in their **natural environment**, which is more appropriate for the initial data gathering phase
 * or have users come into the **lab** to interact with prototypes
 
-## Think Aloud Technique
+**Think Aloud Technique**:
 * Sometimes it is enough to simply observe the mechanics of a task, but other times you also need to know what the user is thinking
 * This technique asks users to give a running commentary of what they are thinking about
 * If they forget to think aloud, remind them
