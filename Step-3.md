@@ -1,5 +1,7 @@
 # Step 3 (20%): Low-fidelity prototype and evaluation
 
+Here is our [working document for step 3](https://1drv.ms/w/s!AlO7D5ntW4Nmh60vL5JWZPZtOKN67A?e=sGaSdH)!
+
 ## 1. Four major tasks [4 marks]
 * Select four major tasks in your proposed project.
 * Note that the tasks should be something other than login activities (such as login or logout) or data management routines (adding/deleting/editing a user).
