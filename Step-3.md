@@ -1,14 +1,14 @@
 # Step 3 (20%): Low-fidelity prototype and evaluation
 
-Here is our [working document for step 3](https://1drv.ms/w/s!AlO7D5ntW4Nmh60vL5JWZPZtOKN67A?e=sGaSdH)!
-
 ## 1. Four major tasks [4 marks]
 * Select four major tasks in your proposed project.
 * Note that the tasks should be something other than login activities (such as login or logout) or data management routines (adding/deleting/editing a user).
+* [Main document for Step 3](https://1drv.ms/w/s!AlO7D5ntW4Nmh60vL5JWZPZtOKN67A?e=sGaSdH)
 
 ## 2. Paper prototypes [6 marks]
 * Build paper prototypes for the selected tasks
 * Criteria: Does the paper prototype support all of the required functions for the selected tasks in step 1?
+* [Version 1 of the Paper Prototype](https://1drv.ms/u/s!AlO7D5ntW4Nmh69i9RKazaWNmyo4CA?e=97O42n)
 
 ## 3. Initial evaluation [6 marks]
 * Evaluate your prototypes with at least three users
