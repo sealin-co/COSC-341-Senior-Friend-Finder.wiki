@@ -12,7 +12,10 @@ Identifying users' needs. Due **February 28, 2020 at 9:00pm**. -- Done!
 ## [Step 3 (20%)](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Step-3)
 Low-fidelity prototype and evaluation. Due **March 13, 2020 at 9:00pm**.
 
+## Presentation
+See the presentation template. Due **March 31, 2020 in class**.
+
 ## [Step 4 (35%)](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Step-4)
-High-fidelity prototype and evaluation with presentation. Due **March 31**.
+High-fidelity prototype and evaluation. Due **April 3, 2020 at 9:00pm**.
 
 
