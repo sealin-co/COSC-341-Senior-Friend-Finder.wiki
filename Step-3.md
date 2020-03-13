@@ -17,6 +17,7 @@
 ## 4. Modification [2 marks]
 * Revise/modify your prototypes based on users’ feedback to address the issues revealed during the initial evaluation step
 * [Modified version of the Paper Prototype](https://xd.adobe.com/view/ac5128ec-c789-47a4-4d66-a20f29f8a9dc-da60/)
+* [Modified 2](https://xd.adobe.com/view/ac5128ec-c789-47a4-4d66-a20f29f8a9dc-da60/)
 
 ## 5. Further evaluation [3 marks]
 * After revising, evaluate your prototypes with at least three users (do not include the same users as you used in step 3)
