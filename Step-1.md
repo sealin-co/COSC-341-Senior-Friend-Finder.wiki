@@ -1,8 +1,8 @@
 # Step 1 (10%): User profile and user experience goal
 
-[Our working document](https://1drv.ms/w/s!AlO7D5ntW4Nmh6Q4JkOyPw5bDZUTTQ?e=KpJZnr) that will eventually be submitted
+[Our submitted document](https://1drv.ms/b/s!AlO7D5ntW4Nmh7YqLxOW7pvN2nn1dQ?e=9qkZjC)
 
-Due date: Feb 14th @ 9pm
+Due date: 14 February 2020 at 9:00pm
 
 ## Meeting on January 21, 2020
 
