@@ -8,7 +8,7 @@ Select a project topic and get it approved by the professor by **January 17, 202
 * Due February 14, 2020 at 9:00pm
 * View our [step 1](https://1drv.ms/b/s!AlO7D5ntW4Nmh7YqLxOW7pvN2nn1dQ?e=9qkZjC)
 
-## [Step 2 (15%)](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Step-2)
+## [Step 2: Requirements Gathering](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Step-2)
 * 15% of project grade
 * Due February 28, 2020 at 9:00pm
 * View our [step 2](https://1drv.ms/b/s!AlO7D5ntW4Nmh7YpVF27G9LnmdSvaQ?e=4rY4LN)
