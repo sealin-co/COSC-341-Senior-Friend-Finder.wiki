@@ -1,8 +1,6 @@
 # Step 2 (15%): Identifying users' needs
 
-[Working document for Step 2 Part 1](https://1drv.ms/w/s!AlO7D5ntW4Nmh6kpSfgHO3B-qWXVbA?e=83vRB8)
-
-**due February 28 by 9pm**
+View our [step 2 document](https://1drv.ms/b/s!AlO7D5ntW4Nmh7YpVF27G9LnmdSvaQ?e=dgHSuh)
 
 The goal of this step is to gather [requirements](https://github.com/sealin-co/COSC-341-Senior-Friend-Finder/wiki/Requirements) for your project, where you need to explore what your users may require in your system. First, identify at least four users (at least two from primary user profile) for your system. Justify how they are primary and secondary users in your system. Use a requirement gathering technique (e.g., questionnaires, interviews, or any other method discussed in class appropriate for your application) to collect data from them. Provide the rationale for selecting the technique for requirement gathering. Also, follow the strategies and formats discuss in the class (e.g., open-ended, close-ended questions, using different phases such as introductions, warm-up questions, main sessions etc.)
 Categorize the collected feedback into functional, data, environment and usability requirements. There should be at least three major findings under each category. Also, produce two scenarios showing how the users are expected to interact with the system.
